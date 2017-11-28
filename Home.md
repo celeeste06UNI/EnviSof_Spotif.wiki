@@ -2,7 +2,7 @@
 
 ## Contenido
 
-1. ###[Especificación de Requisitos](https://github.com/celeeste06UNI/EnviSof_Spotif/wiki/Especificaci%C3%B3n-de-Requisitos)
+1. ### [Especificación de Requisitos](https://github.com/celeeste06UNI/EnviSof_Spotif/wiki/Especificaci%C3%B3n-de-Requisitos)
 2. ### Diagrama Casos de Uso
 3. ### Gesitón de la Calidad
 4. ### Enlace a Actas
