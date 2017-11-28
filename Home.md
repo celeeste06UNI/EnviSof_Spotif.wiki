@@ -8,6 +8,3 @@
 4. ### [Actas de reuniones](https://github.com/celeeste06UNI/EnviSof_Spotif/wiki/Actas)
 
 ***
-
-
-[Enlace a Actas](https://drive.google.com/drive/folders/17tF8kX3tFLZSb1dV5ojvqsBZe0rg3s9N)
