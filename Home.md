@@ -1,4 +1,4 @@
-# Wiki del proyecto Spotif de la empresa Environmental Software**
+# Wiki del proyecto Spotif de la empresa Environmental Software
 
 ## Contenido
 
