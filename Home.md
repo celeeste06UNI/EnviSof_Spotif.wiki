@@ -4,7 +4,7 @@
 En esta wiki se van a enlazar todos los documentos respectivos al proyecto Spotif. Están enlazados a google Docs que es la herramienta utilizada para el almacenamiento y control de las versiones de los documentos, explicado en el documento "Gestión de la Configuración"
 
 ## Contenido Empresa
-1. ###[DOCUMENTACIÓN EMPRESA]
+1. ### [DOCUMENTACIÓN PROYECTO]
 
 ## Contenido Proyecto
 1. ### [DOCUMENTACIÓN PROYECTO](https://github.com/celeeste06UNI/EnviSof_Spotif/wiki/Especificaci%C3%B3n-de-Requisitos)
