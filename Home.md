@@ -53,5 +53,6 @@ En este documento se puede encontrar:
 Documentos de los Casos de Uso del proyecto, tanto la descripción como el diagrama de flujo. Además se incluye un diagrama de clases para realizar el diseño y posteriormente la implementación.
 
 3. ### [ACTAS DE REUNIONES](https://drive.google.com/drive/folders/17tF8kX3tFLZSb1dV5ojvqsBZe0rg3s9N)
+Todas las reuniones se han dado por finalizadas con un acta como forma de registrar las decisiones y horas.
 
 ***
