@@ -41,7 +41,7 @@ Si se accede a este link se podrá consultar toda la documentación relativa a l
 En este documento se puede encontrar:
 * PUNTO 1. **Introducción**. En este punto se realizará una introducción al PUD.
 * PUNTO 2. **Supuestos y requisitos funcionales**. Se encuentran los supuestos para la realización del proyecto, además de los requisitos funcionales del sistema, tanto imprescindibles como los añadidos por el equipo.
-* PUNTO 3. Bloque 1. En este bloque hay dos puntos importantes: **El "PUD" en el 3.1** y la **"Gestión de Configuración" en el punto 3.2**.
+* PUNTO 3. **Bloque 1**. En este bloque hay dos puntos importantes: **El "PUD" en el 3.1** y la **"Gestión de Configuración" en el punto 3.2**.
 
 2. ### [DIAGRAMAS DE CASOS DE USO Y CLASES](https://github.com/celeeste06UNI/EnviSof_Spotif/wiki/Diagrama-Casos-de-Uso)
 Documentos de los Casos de Uso del proyecto, tanto la descripción como el diagrama de flujo. Además se incluye un diagrama de clases para realizar el diseño y posteriormente la implementación.
