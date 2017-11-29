@@ -15,7 +15,7 @@ Si se accede a este link se podrá consultar toda la documentación relativa a l
 
     **2.1. Ciclo de vida.**
 
-**    2.2. Mapa de procesos.**
+    **2.2. Mapa de procesos.**
 
     **2.3. Metodologías de desarrollo.**
 
