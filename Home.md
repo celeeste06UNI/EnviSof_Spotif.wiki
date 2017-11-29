@@ -4,18 +4,29 @@
 En esta wiki se van a enlazar todos los documentos respectivos al proyecto Spotif. Están enlazados a google Docs que es la herramienta utilizada para el almacenamiento y control de las versiones de los documentos, explicado en el documento "Gestión de la Configuración"
 
 ## Contenido Empresa
+
 1. ### [DOCUMENTACIÓN EMPRESA](https://drive.google.com/drive/u/0/folders/1sMcdQGyP8bXIOHQLIDhrNwUvjS8F2WGI)
+
 * PUNTO 1. INTRODUCCIÓN.
+
 * PUNTO 2. ORGANIZACIÓN DE LA EMPRESA.
+
     2.1. Ciclo de vida.
+
     2.2. Mapa de procesos.
+
     2.3. Metodologías de desarrollo.
+
     2.4. Tipo de Software que desarrolla.
+
     2.5. Estructura de la empresa.
+
     2.6. Dimensión económica.
+
     2.7. Estrategias de publicidad.
 
 * PUNTO 3. INFRAESTRUCTURA DE LA EMPRESA.
+
 * PUNTO 4. PLAN ECONÓMICO DE LA EMPRESA.
 
 ## Contenido Proyecto
