@@ -47,6 +47,6 @@ En este documento se puede encontrar:
 2. ### [DIAGRAMAS DE CASOS DE USO Y CLASES](https://github.com/celeeste06UNI/EnviSof_Spotif/wiki/Diagrama-Casos-de-Uso)
 Documentos de los Casos de Uso del proyecto, tanto la descripción como el diagrama de flujo. Además se incluye un diagrama de clases para realizar el diseño y posteriormente la implementación.
 
-3. ### [ACTAS DE REUNIONES](https://github.com/celeeste06UNI/EnviSof_Spotif/wiki/Actas)
+3. ### [ACTAS DE REUNIONES](https://drive.google.com/drive/folders/17tF8kX3tFLZSb1dV5ojvqsBZe0rg3s9N)
 
 ***
