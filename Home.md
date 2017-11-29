@@ -8,7 +8,7 @@ En esta wiki se van a enlazar todos los documentos respectivos al proyecto Spoti
 ## Contenido Empresa
 
 1. ### [DOCUMENTACIÓN EMPRESA](https://drive.google.com/drive/u/0/folders/1sMcdQGyP8bXIOHQLIDhrNwUvjS8F2WGI)
-Si se accede a este link se podrá consultar toda la documentación relativa a la empresa. En un documento llamado "Empresa" en el que encontrará el siguiente **ÍNDICE:**
+Si se accede a este link se podrá consultar toda la documentación relativa a la empresa, en un documento llamado "Empresa" en el que encontrará el siguiente **índice:**
 
 * PUNTO 1. **INTRODUCCIÓN.** Breve explicación sobre la empresa y a los proyectos a los que nos dirigimos.
 
@@ -40,9 +40,9 @@ Si se accede a este link se podrá consultar toda la documentación relativa a l
 ## Contenido Proyecto
 1. ### [DOCUMENTACIÓN PROYECTO](https://github.com/celeeste06UNI/EnviSof_Spotif/wiki/Especificaci%C3%B3n-de-Requisitos)
 En este documento se puede encontrar:
-* PUNTO 1. **Introducción**. En este punto se realizará una introducción al PUD.
-* PUNTO 2. **Supuestos y requisitos funcionales**. Se encuentran los supuestos para la realización del proyecto, además de los requisitos funcionales del sistema, tanto imprescindibles como los añadidos por el equipo.
-* PUNTO 3. **Bloque 1**. En este bloque hay dos puntos importantes: **El "PUD" en el 3.1** y la **"Gestión de Configuración" en el punto 3.2**.
+* PUNTO 1. **INTRODUCCIÓN**. En este punto se realizará una introducción al PUD.
+* PUNTO 2. **SUPUESTOS Y REQUISITOS FUNCIONALES**. Se encuentran los supuestos para la realización del proyecto, además de los requisitos funcionales del sistema, tanto imprescindibles como los añadidos por el equipo.
+* PUNTO 3. **BLOQUE 1**. En este bloque hay dos puntos importantes: **El "PUD" en el 3.1** y la **"Gestión de Configuración" en el punto 3.2**.
 
 2. ### [DIAGRAMAS DE CASOS DE USO Y CLASES](https://github.com/celeeste06UNI/EnviSof_Spotif/wiki/Diagrama-Casos-de-Uso)
 Documentos de los Casos de Uso del proyecto, tanto la descripción como el diagrama de flujo. Además se incluye un diagrama de clases para realizar el diseño y posteriormente la implementación.
