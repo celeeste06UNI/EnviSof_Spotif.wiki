@@ -13,12 +13,12 @@ Si se accede a este link se podrá consultar toda la documentación relativa a l
 
 * PUNTO 2. **ORGANIZACIÓN DE LA EMPRESA.**. 
 
-    **2.1. Ciclo de vida.**. Ciclo de vida seleccionado y por qué de la decisión.
+    **2.1. Ciclo de vida.** Ciclo de vida seleccionado y por qué de la decisión.
 
-    **2.2. Mapa de procesos.**. Procesos seleccionados del modelo de procesos de la ISO 12207, así como una breve 
+    **2.2. Mapa de procesos.** Procesos seleccionados del modelo de procesos de la ISO 12207, así como una breve 
       explicación de la decisión tomada por la empresa.
 
-    **2.3. Metodologías de desarrollo.**. Al igual que hemos seleccionado un ciclo de vida y un mapa de procesos, es 
+    **2.3. Metodologías de desarrollo.** Al igual que hemos seleccionado un ciclo de vida y un mapa de procesos, es 
       esencial la selección de la metodología de desarrollo y por ello se ha incluido este punto. En él se explica la 
       decisión tomada con respecto a la metodología.
 
@@ -27,10 +27,10 @@ Si se accede a este link se podrá consultar toda la documentación relativa a l
     **2.5. Estructura de la empresa.** Se detalla la estructura organizacional así como las personas responsables de cada 
       departamento.
 
-    **2.6. Dimensión económica.**. Explicación de los recursos económicos que dispone la empresa para hacer frente a los 
+    **2.6. Dimensión económica.** Explicación de los recursos económicos que dispone la empresa para hacer frente a los 
       proyectos.
 
-    **2.7. Estrategias de publicidad.**. Recursos usados por al empresa para publicitarse.
+    **2.7. Estrategias de publicidad.** Recursos usados por al empresa para publicitarse.
 
 * PUNTO 3. INFRAESTRUCTURA DE LA EMPRESA.
 
