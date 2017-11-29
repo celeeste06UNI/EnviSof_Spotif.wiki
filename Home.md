@@ -38,7 +38,7 @@ Si se accede a este link se podrá consultar toda la documentación relativa a l
 * PUNTO 4. **PLAN ECONÓMICO DE LA EMPRESA.** Presupuesto de la empresa en el primer mes, así como en los meses posteriores.
 
 ## Contenido Proyecto
-1. ### [DOCUMENTACIÓN PROYECTO](https://github.com/celeeste06UNI/EnviSof_Spotif/wiki/Especificaci%C3%B3n-de-Requisitos)
+1. ### [DOCUMENTACIÓN PROYECTO](https://drive.google.com/drive/folders/1Km1fYITtZ0SO8D0chJeBJeBcjfxdskvd)
 En este documento se puede encontrar:
 * PUNTO 1. **INTRODUCCIÓN**. En este punto se realizará una introducción al PUD.
 * PUNTO 2. **SUPUESTOS Y REQUISITOS FUNCIONALES**. Se encuentran los supuestos para la realización del proyecto, además de los requisitos funcionales del sistema, tanto imprescindibles como los añadidos por el equipo.
