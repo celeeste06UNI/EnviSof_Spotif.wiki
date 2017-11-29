@@ -60,4 +60,4 @@ Documentos de los Casos de Uso del proyecto, tanto la descripción como el diagr
 Todas las reuniones se han dado por finalizadas con un acta como forma de registrar las decisiones y horas.
 ***
 ## Página Web
-Si quiere visitarnos o ponerse en contacto con nosotros puede acceder a nuestra [página web](https://sites.google.com/view/environmentalsoftware)
+Si quiere visitarnos o ponerse en contacto con nosotros puede acceder a nuestra [página web](https://sites.google.com/view/environmentalsoftware). En ella podrás encontrar la documentación a la que se ha hecho referencia en esta wiki además de nuestro contacto y otros proyectos realizado por la empresa.
