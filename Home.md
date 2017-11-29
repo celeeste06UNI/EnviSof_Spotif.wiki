@@ -9,23 +9,28 @@ En esta wiki se van a enlazar todos los documentos respectivos al proyecto Spoti
 1. ### [DOCUMENTACIÓN EMPRESA](https://drive.google.com/drive/u/0/folders/1sMcdQGyP8bXIOHQLIDhrNwUvjS8F2WGI)
 Si se accede a este link se podrá consultar toda la documentación relativa a la empresa. Toda la información que se puede encontrar es:
 
-* PUNTO 1. **INTRODUCCIÓN.**
+* PUNTO 1. **INTRODUCCIÓN.**. Breve explicación sobre la empresa y a los proyectos a los que nos dirigimos.
 
-* PUNTO 2. **ORGANIZACIÓN DE LA EMPRESA.**
+* PUNTO 2. **ORGANIZACIÓN DE LA EMPRESA.**. 
 
-    **2.1. Ciclo de vida.**
+    **2.1. Ciclo de vida.**. Ciclo de vida seleccionado y por qué de la decisión.
 
-    **2.2. Mapa de procesos.**
+    **2.2. Mapa de procesos.**. Procesos seleccionados del modelo de procesos de la ISO 12207, así como una breve 
+      explicación de la decisión tomada por la empresa.
 
-    **2.3. Metodologías de desarrollo.**
+    **2.3. Metodologías de desarrollo.**. Al igual que hemos seleccionado un ciclo de vida y un mapa de procesos, es 
+      esencial la selección de la metodología de desarrollo y por ello se ha incluido este punto. En él se explica la 
+      decisión tomada con respecto a la metodología.
 
-    **2.4. Tipo de Software que desarrolla.**
+    **2.4. Tipo de Software que desarrolla.** Breve explicación de los proyectos a los que puede hacer frente la empresa.
 
-    **2.5. Estructura de la empresa.**
+    **2.5. Estructura de la empresa.** Se detalla la estructura organizacional así como las personas responsables de cada 
+      departamento.
 
-    **2.6. Dimensión económica.**
+    **2.6. Dimensión económica.**. Explicación de los recursos económicos que dispone la empresa para hacer frente a los 
+      proyectos.
 
-    **2.7. Estrategias de publicidad.**
+    **2.7. Estrategias de publicidad.**. Recursos usados por al empresa para publicitarse.
 
 * PUNTO 3. INFRAESTRUCTURA DE LA EMPRESA.
 
