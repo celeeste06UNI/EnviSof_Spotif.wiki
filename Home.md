@@ -44,7 +44,7 @@ En este documento se puede encontrar:
 * PUNTO 2. **SUPUESTOS Y REQUISITOS FUNCIONALES**. Se encuentran los supuestos para la realización del proyecto, además de los requisitos funcionales del sistema, tanto imprescindibles como los añadidos por el equipo.
 * PUNTO 3. **BLOQUE 1**. En este bloque hay dos puntos importantes: **El "PUD" en el 3.1** y la **"Gestión de Configuración" en el punto 3.2**.
 
-2. ### [DIAGRAMAS DE CASOS DE USO Y CLASES](https://github.com/celeeste06UNI/EnviSof_Spotif/wiki/Diagrama-Casos-de-Uso)
+2. ### [DIAGRAMAS DE CASOS DE USO Y CLASES](https://drive.google.com/drive/folders/1MRVjK8VATwboqQzdEOK_BYY_N9fdO8s4)
 Documentos de los Casos de Uso del proyecto, tanto la descripción como el diagrama de flujo. Además se incluye un diagrama de clases para realizar el diseño y posteriormente la implementación.
 
 3. ### [ACTAS DE REUNIONES](https://drive.google.com/drive/folders/17tF8kX3tFLZSb1dV5ojvqsBZe0rg3s9N)
