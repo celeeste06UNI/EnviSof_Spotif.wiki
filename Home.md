@@ -9,7 +9,7 @@ En esta wiki se van a enlazar todos los documentos respectivos al proyecto Spoti
 1. ### [DOCUMENTACIÓN EMPRESA](https://drive.google.com/drive/u/0/folders/1sMcdQGyP8bXIOHQLIDhrNwUvjS8F2WGI)
 Si se accede a este link se podrá consultar toda la documentación relativa a la empresa. Toda la información que se puede encontrar es:
 
-* PUNTO 1. **## INTRODUCCIÓN.** Breve explicación sobre la empresa y a los proyectos a los que nos dirigimos.
+* PUNTO 1. **INTRODUCCIÓN.** Breve explicación sobre la empresa y a los proyectos a los que nos dirigimos.
 
 * PUNTO 2. **ORGANIZACIÓN DE LA EMPRESA.**. 
 
@@ -44,6 +44,7 @@ En este documento se puede encontrar:
 * PUNTO 3. Bloque 1. En este bloque hay dos puntos importantes: **El "PUD" en el 3.1** y la **"Gestión de Configuración" en el punto 3.2**.
 
 2. ### [DIAGRAMAS DE CASOS DE USO](https://github.com/celeeste06UNI/EnviSof_Spotif/wiki/Diagrama-Casos-de-Uso)
+Documentos de los Casos de Uso del proyecto, tanto la descripción 
 3. ### [ACTAS DE REUNIONES](https://github.com/celeeste06UNI/EnviSof_Spotif/wiki/Actas)
 
 ***
