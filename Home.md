@@ -6,9 +6,9 @@ En esta wiki se van a enlazar todos los documentos respectivos al proyecto Spoti
 ## Contenido
 1. ### [DOCUMENTACIÓN PROYECTO](https://github.com/celeeste06UNI/EnviSof_Spotif/wiki/Especificaci%C3%B3n-de-Requisitos)
 En este documento se puede encontrar:
-* PUNTO 1. Introducción. En este punto se realizará una introducción al PUD.
-* PUNTO 2. Supuestos y requisitos funcionales. Se encuentran los supuestos para la realización del proyecto, además de los requisitos funcionales del sistema, tanto imprescindibles como los añadidos por el equipo.
-* PUNTO 3. Bloque 1. En este bloque hay dos puntos importantes: El "PUD" en el 3.1 y la "Gestión de Configuración" en el punto 3.2.
+* PUNTO 1. **Introducción**. En este punto se realizará una introducción al PUD.
+* PUNTO 2. **Supuestos y requisitos funcionales**. Se encuentran los supuestos para la realización del proyecto, además de los requisitos funcionales del sistema, tanto imprescindibles como los añadidos por el equipo.
+* PUNTO 3. Bloque 1. En este bloque hay dos puntos importantes: **El "PUD" en el 3.1** y la** "Gestión de Configuración" en el punto 3.2**.
 
 2. ### [Diagrama Casos de Uso](https://github.com/celeeste06UNI/EnviSof_Spotif/wiki/Diagrama-Casos-de-Uso)
 3. ### [Actas de reuniones](https://github.com/celeeste06UNI/EnviSof_Spotif/wiki/Actas)
