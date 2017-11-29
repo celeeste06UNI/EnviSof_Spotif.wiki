@@ -8,7 +8,7 @@ En esta wiki se van a enlazar todos los documentos respectivos al proyecto Spoti
 ## Contenido Empresa
 
 1. ### [DOCUMENTACIÓN EMPRESA](https://drive.google.com/drive/u/0/folders/1sMcdQGyP8bXIOHQLIDhrNwUvjS8F2WGI)
-Si se accede a este link se podrá consultar toda la documentación relativa a la empresa. Toda la información que se puede encontrar es:
+Si se accede a este link se podrá consultar toda la documentación relativa a la empresa. En un documento llamado "Empresa" en el que encontrará el siguiente **ÍNDICE:**
 
 * PUNTO 1. **INTRODUCCIÓN.** Breve explicación sobre la empresa y a los proyectos a los que nos dirigimos.
 
