@@ -5,6 +5,8 @@ En esta wiki se van a enlazar todos los documentos respectivos al proyecto Spoti
 
 * **Nota:** Todos los link acceden a la carpeta correspondiente donde se pueden encontrar las diferentes versiones realizadas de cada documento. Si quiere revisar la última versión debe acceder a la versión "Master"
 
+***
+
 ## Contenido Empresa
 
 1. ### [DOCUMENTACIÓN EMPRESA](https://drive.google.com/drive/u/0/folders/1sMcdQGyP8bXIOHQLIDhrNwUvjS8F2WGI)
@@ -33,6 +35,8 @@ Si se accede a este link se podrá consultar toda la documentación relativa a l
 
 * PUNTO 4. **PLAN ECONÓMICO DE LA EMPRESA.** Presupuesto de la empresa en el primer mes, así como en los meses posteriores.
 
+***
+
 ## Contenido Proyecto
 
 1. ### [DOCUMENTACIÓN PROYECTO](https://drive.google.com/drive/folders/1Km1fYITtZ0SO8D0chJeBJeBcjfxdskvd)
@@ -54,5 +58,6 @@ Documentos de los Casos de Uso del proyecto, tanto la descripción como el diagr
 
 3. ### [ACTAS DE REUNIONES](https://drive.google.com/drive/folders/17tF8kX3tFLZSb1dV5ojvqsBZe0rg3s9N)
 Todas las reuniones se han dado por finalizadas con un acta como forma de registrar las decisiones y horas.
-
 ***
+## Página Web
+
