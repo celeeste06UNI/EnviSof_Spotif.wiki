@@ -31,8 +31,6 @@ Si se accede a este link se podrá consultar toda la documentación relativa a l
 > 2.7. Estrategias de publicidad. Recursos usados por al empresa para publicitarse.
 
 
-* PUNTO 3. **INFRAESTRUCTURA DE LA EMPRESA**. En este punto se habla de los medios físicos y los recursos computacionales necesarios para que funcione la empresa.
-
 * PUNTO 4. **PLAN ECONÓMICO DE LA EMPRESA.** Presupuesto de la empresa en el primer mes, así como en los meses posteriores.
 
 ***
