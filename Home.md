@@ -1,11 +1,13 @@
 # Wiki del proyecto Spotif de la empresa Environmental Software
 
 ## Introducción
-En esta wiki se van a enlazar todos los documentos respectivos al proyecto Spotif. Están enlazados a google Docs que es la herramienta utilizada para el almacenamiento y control de las versiones de los documentos, explicado en el documento "Gestión de la Configuración"
+En esta wiki se van a enlazar todos los documentos respectivos al proyecto Spotif y a la empresa que realiza el proyecto. Están enlazados a google Docs que es la herramienta utilizada para el almacenamiento y control de las versiones de los documentos, explicado en el documento "Gestión de la Configuración"
+* Nota: Todos los link acceden a la carpeta correspondiente donde se pueden encontrar las diferentes versiones realizadas de cada documento. Si quiere revisar la ultima versión debe acceder a la versión "Master"
 
 ## Contenido Empresa
 
 1. ### [DOCUMENTACIÓN EMPRESA](https://drive.google.com/drive/u/0/folders/1sMcdQGyP8bXIOHQLIDhrNwUvjS8F2WGI)
+Si se accede a este link se podrá consultar toda la documentación relativa a la empresa. Toda la información que se puede encontrar es:
 
 * PUNTO 1. INTRODUCCIÓN.
 
