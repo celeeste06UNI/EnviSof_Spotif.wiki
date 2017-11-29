@@ -34,12 +34,19 @@ Si se accede a este link se podrá consultar toda la documentación relativa a l
 * PUNTO 4. **PLAN ECONÓMICO DE LA EMPRESA.** Presupuesto de la empresa en el primer mes, así como en los meses posteriores.
 
 ## Contenido Proyecto
+
 1. ### [DOCUMENTACIÓN PROYECTO](https://drive.google.com/drive/folders/1Km1fYITtZ0SO8D0chJeBJeBcjfxdskvd)
+
 En este documento se puede encontrar:
+
 * PUNTO 1. **INTRODUCCIÓN**. En este punto se realizará una introducción al PUD.
+
 * PUNTO 2. **SUPUESTOS Y REQUISITOS FUNCIONALES**. Se encuentran los supuestos para la realización del proyecto, además de los requisitos funcionales del sistema, tanto imprescindibles como los añadidos por el equipo.
+
 * PUNTO 3. **BLOQUE 1**. En este bloque hay dos puntos importantes: 
+
 > 3.1. El Proceso Unificado de Desarrollo.
+
 > 3.2. Gestión de Configuración
 
 2. ### [DIAGRAMAS DE CASOS DE USO Y CLASES](https://drive.google.com/drive/folders/1MRVjK8VATwboqQzdEOK_BYY_N9fdO8s4)
