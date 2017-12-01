@@ -54,11 +54,13 @@ En este documento se puede encontrar:
 Documentos de los Casos de Uso del proyecto, tanto la descripción como el diagrama de flujo. Además se incluye un diagrama de clases para realizar el diseño y posteriormente la implementación.
 Los diagramas de Casos de Uso del Cliente podemos encontrarlos en el apartado 2.1 y los del Servidor en el 2.2. Sin embargo, los diagramas de Clases los encontramos en el apartado 3.
 
-4. ### [ACTAS DE REUNIONES]
+4. ### [ACTAS DE REUNIONES](https://drive.google.com/open?id=17tF8kX3tFLZSb1dV5ojvqsBZe0rg3s9N)
 Todas las reuniones se han dado por finalizadas con un acta como forma de registrar las decisiones y horas.
 ***
 
 Todos la documentación anterior ha sido realizada para la creación de la aplicación Spotif, para poder ejecutar la aplicación se ha creado un [manual de usuario](https://drive.google.com/file/d/1qkrUD_C0wn7OAz_JSF5rYHhtq56_nBL6/view?usp=sharing)
+
+Nota: Se necesita una BBDD la cual la podemos encontrar aquí:
 
 ## Página Web
 Si quiere visitarnos o ponerse en contacto con nosotros puede acceder a nuestra [página web](https://sites.google.com/view/environmentalsoftware). En ella podrás encontrar la documentación a la que se ha hecho referencia en esta wiki además de nuestro contacto y otros proyectos realizado por la empresa.
