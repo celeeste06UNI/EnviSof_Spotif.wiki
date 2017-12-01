@@ -64,7 +64,7 @@ Todas las reuniones se han dado por finalizadas con un acta como forma de regist
 
 ## _Nota: Se necesita una BBDD la cual la podemos encontrar [aquí](https://drive.google.com/file/d/1ABMbyTnK1Gsk20tYckY_jPvkE7yLZ26Y/view?usp=sharing)._
 
-
+El .jar obtenido se puede encontrar [aquí](https://drive.google.com/open?id=1GAt0PnIxKZ8CXBVpTwuXoakO5HfsOw2d)
 ***
 
 
