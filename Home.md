@@ -50,6 +50,8 @@ En este documento se puede encontrar:
 
 
 2. ### [GESTIÓN DE LA CONFIGURACIÓN]
+Todos la documentación ha seguido el Plan de Gestión de Configuración de la empresa que es el documento que podemos encontrar en este apartado.
+
 3. ### [DIAGRAMAS DE CASOS DE USO Y CLASES](https://drive.google.com/open?id=1vJOW7HAwisf5YNenwZMH8o2dBLoPRi6f)
 Documentos de los Casos de Uso del proyecto, tanto la descripción como el diagrama de flujo. Además se incluye un diagrama de clases para realizar el diseño y posteriormente la implementación.
 Los diagramas de Casos de Uso del Cliente podemos encontrarlos en el apartado 2.1 y los del Servidor en el 2.2. Sin embargo, los diagramas de Clases los encontramos en el apartado 3.
