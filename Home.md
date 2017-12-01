@@ -52,9 +52,9 @@ En este documento se puede encontrar:
 
 2. ### [GESTIÓN DE LA CONFIGURACIÓN]
 3. ### [DIAGRAMAS DE CASOS DE USO Y CLASES](https://drive.google.com/drive/folders/1MRVjK8VATwboqQzdEOK_BYY_N9fdO8s4)
-Documentos de los Casos de Uso del proyecto, tanto la descripción como el diagrama de flujo. Además se incluye un diagrama de clases para realizar el diseño y posteriormente la implementación.
+Documentos de los Casos de Uso del proyecto, tanto la descripción como el diagrama de flujo. Además se incluye un diagrama de clases para realizar el diseño y posteriormente la implementación. 
 
-4. ### [ACTAS DE REUNIONES](https://drive.google.com/drive/folders/17tF8kX3tFLZSb1dV5ojvqsBZe0rg3s9N)
+4. ### [ACTAS DE REUNIONES](https://drive.google.com/file/d/1vJOW7HAwisf5YNenwZMH8o2dBLoPRi6f/view?usp=sharing)
 Todas las reuniones se han dado por finalizadas con un acta como forma de registrar las decisiones y horas.
 ***
 
