@@ -54,7 +54,7 @@ En este documento se puede encontrar:
 Documentos de los Casos de Uso del proyecto, tanto la descripción como el diagrama de flujo. Además se incluye un diagrama de clases para realizar el diseño y posteriormente la implementación.
 Los diagramas de Casos de Uso del Cliente podemos encontrarlos en el apartado 2.1 y los del Servidor en el 2.2. Sin embargo, los diagramas de Clases los encontramos en el apartado 3.
 
-4. ### [ACTAS DE REUNIONES](https://drive.google.com/file/d/1vJOW7HAwisf5YNenwZMH8o2dBLoPRi6f/view?usp=sharing)
+4. ### [ACTAS DE REUNIONES]
 Todas las reuniones se han dado por finalizadas con un acta como forma de registrar las decisiones y horas.
 ***
 
