@@ -51,11 +51,16 @@ En este documento se puede encontrar:
 
 > 3.2. Gestión de Configuración
 
-2. ### [DIAGRAMAS DE CASOS DE USO Y CLASES](https://drive.google.com/drive/folders/1MRVjK8VATwboqQzdEOK_BYY_N9fdO8s4)
+
+2. ### [GESTIÓN DE LA CONFIGURACIÓN]
+3. ### [DIAGRAMAS DE CASOS DE USO Y CLASES](https://drive.google.com/drive/folders/1MRVjK8VATwboqQzdEOK_BYY_N9fdO8s4)
 Documentos de los Casos de Uso del proyecto, tanto la descripción como el diagrama de flujo. Además se incluye un diagrama de clases para realizar el diseño y posteriormente la implementación.
 
-3. ### [ACTAS DE REUNIONES](https://drive.google.com/drive/folders/17tF8kX3tFLZSb1dV5ojvqsBZe0rg3s9N)
+4. ### [ACTAS DE REUNIONES](https://drive.google.com/drive/folders/17tF8kX3tFLZSb1dV5ojvqsBZe0rg3s9N)
 Todas las reuniones se han dado por finalizadas con un acta como forma de registrar las decisiones y horas.
 ***
+
+Todos la documentación anterior ha sido realizada para la creación de la aplicación Spotif, para poder ejecutar la aplicación se ha creado un[manual de usuario](https://drive.google.com/file/d/1qkrUD_C0wn7OAz_JSF5rYHhtq56_nBL6/view?usp=sharing)
+
 ## Página Web
 Si quiere visitarnos o ponerse en contacto con nosotros puede acceder a nuestra [página web](https://sites.google.com/view/environmentalsoftware). En ella podrás encontrar la documentación a la que se ha hecho referencia en esta wiki además de nuestro contacto y otros proyectos realizado por la empresa.
