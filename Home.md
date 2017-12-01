@@ -51,7 +51,7 @@ En este documento se puede encontrar:
 > 3.1. El Proceso Unificado de Desarrollo.
 
 
-2. ### [GESTIÓN DE LA CONFIGURACIÓN]
+2. ### [GESTIÓN DE LA CONFIGURACIÓN](https://drive.google.com/file/d/1FnhTZW_6y9rkfvFcjUtcRSmZLgz9rJ-Q/view?usp=sharing)
 Todos la documentación ha seguido el Plan de Gestión de Configuración de la empresa que es el documento que podemos encontrar en este apartado.
 
 3. ### [DIAGRAMAS DE CASOS DE USO Y CLASES](https://drive.google.com/open?id=1vJOW7HAwisf5YNenwZMH8o2dBLoPRi6f)
