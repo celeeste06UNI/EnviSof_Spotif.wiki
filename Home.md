@@ -3,13 +3,11 @@
 ## Introducción
 En esta wiki se van a enlazar todos los documentos respectivos al proyecto Spotif y a la empresa que realiza el proyecto. Están enlazados a google Docs que es la herramienta utilizada para el almacenamiento y control de las versiones de los documentos, explicado en el documento "Gestión de la Configuración".
 
-* **Nota:** Todos los link acceden a la carpeta correspondiente donde se pueden encontrar las diferentes versiones realizadas de cada documento. Si quiere revisar la última versión debe acceder a la versión "Master"
-
 ***
 
 ## Contenido Empresa
 
-1. ### [DOCUMENTACIÓN EMPRESA](https://drive.google.com/drive/u/0/folders/1sMcdQGyP8bXIOHQLIDhrNwUvjS8F2WGI)
+1. ### [DOCUMENTACIÓN EMPRESA](https://drive.google.com/file/d/1_MPEFDBPIw7DZrPvpEU7lEHNZKvQQhCy/view?usp=sharing)
 Si se accede a este link se podrá consultar toda la documentación relativa a la empresa, en un documento llamado "Empresa" en el que encontrará el siguiente **índice:**
 
 * PUNTO 1. **INTRODUCCIÓN.** Breve explicación sobre la empresa y a los proyectos a los que nos dirigimos.
@@ -60,7 +58,7 @@ Documentos de los Casos de Uso del proyecto, tanto la descripción como el diagr
 Todas las reuniones se han dado por finalizadas con un acta como forma de registrar las decisiones y horas.
 ***
 
-Todos la documentación anterior ha sido realizada para la creación de la aplicación Spotif, para poder ejecutar la aplicación se ha creado un[manual de usuario](https://drive.google.com/file/d/1qkrUD_C0wn7OAz_JSF5rYHhtq56_nBL6/view?usp=sharing)
+Todos la documentación anterior ha sido realizada para la creación de la aplicación Spotif, para poder ejecutar la aplicación se ha creado un [manual de usuario](https://drive.google.com/file/d/1qkrUD_C0wn7OAz_JSF5rYHhtq56_nBL6/view?usp=sharing)
 
 ## Página Web
 Si quiere visitarnos o ponerse en contacto con nosotros puede acceder a nuestra [página web](https://sites.google.com/view/environmentalsoftware). En ella podrás encontrar la documentación a la que se ha hecho referencia en esta wiki además de nuestro contacto y otros proyectos realizado por la empresa.
