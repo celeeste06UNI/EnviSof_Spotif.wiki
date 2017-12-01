@@ -28,6 +28,7 @@ Si se accede a este link se podrá consultar toda la documentación relativa a l
 
 > 2.7. Estrategias de publicidad. Recursos usados por al empresa para publicitarse.
 
+* PUNTO 3. **INFRAESTRUCTURA DE LA EMPRESA.** Este punto no es trivial para el desarrollo de nuestro proyecto pero es necesario para realizar los presupuestos de la empresa.
 
 * PUNTO 4. **PLAN ECONÓMICO DE LA EMPRESA.** Presupuesto de la empresa en el primer mes, así como en los meses posteriores.
 
