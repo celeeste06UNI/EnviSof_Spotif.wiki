@@ -50,7 +50,7 @@ En este documento se puede encontrar:
 
 
 2. ### [GESTIÓN DE LA CONFIGURACIÓN]
-3. ### [DIAGRAMAS DE CASOS DE USO Y CLASES](https://drive.google.com/drive/folders/1MRVjK8VATwboqQzdEOK_BYY_N9fdO8s4)
+3. ### [DIAGRAMAS DE CASOS DE USO Y CLASES](https://drive.google.com/open?id=1vJOW7HAwisf5YNenwZMH8o2dBLoPRi6f)
 Documentos de los Casos de Uso del proyecto, tanto la descripción como el diagrama de flujo. Además se incluye un diagrama de clases para realizar el diseño y posteriormente la implementación. 
 
 4. ### [ACTAS DE REUNIONES](https://drive.google.com/file/d/1vJOW7HAwisf5YNenwZMH8o2dBLoPRi6f/view?usp=sharing)
